@@ -81,7 +81,7 @@
     {
         "name": "mashiro",
         "description": "Mashiro Shiina",
-        "url": "https://cdn.jsdelivr.net/gh/artulloss/live2d/Sakurasou/mashiro/ryoufuku.model.json",
+        "url": "./live2d-models/ryoufuku.model.json",
         "kScale": 0.0007,
         "kXOffset": 1000,
         "kYOffset": -200,
