@@ -1,0 +1,10 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "mira.moc3",
+		"Textures": [
+			"texture_00.png"
+		],
+		"DisplayInfo": "mira.cdi3.json"
+	}
+}

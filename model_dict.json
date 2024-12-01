@@ -111,9 +111,9 @@
         "name": "mira",
         "description": "Mira",
         "url": "/live2d-models/mira/mira.model3.json",
-        "kScale": 0.0007,
+        "kScale": 0.001,
         "kXOffset": 1000,
-        "kYOffset": -200,
+        "kYOffset": -300,
         "idleMotionGroupName": "idle",
         "emotionMap": {
             "neutral": 0,
