@@ -3,8 +3,8 @@
 	"model": "ryoufuku.moc",
 	"textures": [
         "L2DMSR_R_00.png",
-		"mira-hair.png",
-		"Mira-test-clothes.png"
+		"test-hair.png",
+		"test-cloth.png"
 	],
 	"lip_sync": "false",
 	"layout": {
